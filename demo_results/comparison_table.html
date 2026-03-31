@@ -1,0 +1,107 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Road Segmentation Model Comparison</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+                background-color: #f5f5f5;
+            }
+            h1 {
+                color: #333;
+                text-align: center;
+            }
+            table {
+                border-collapse: collapse;
+                margin: 20px auto;
+                background-color: white;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            th {
+                background-color: #4CAF50;
+                color: white;
+                padding: 15px;
+                text-align: center;
+                font-size: 16px;
+            }
+            td {
+                padding: 10px;
+                text-align: center;
+                border: 1px solid #ddd;
+            }
+            img {
+                max-width: 256px;
+                height: auto;
+                border: 1px solid #ccc;
+            }
+            .image-name {
+                font-weight: bold;
+                color: #666;
+                margin-bottom: 10px;
+            }
+            .coverage {
+                font-size: 12px;
+                color: #888;
+                margin-top: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Road Segmentation Model Comparison</h1>
+        <table>
+            <tr>
+                <th>Image</th>
+                <th>Original</th>
+                <th>CV-based</th>
+                <th>SegFormer</th>
+                <th>FastSeg</th>
+            </tr>
+    <tr>
+    <td class='image-name'>tile_x0_y0.png</td>
+    <td><img src='demo_images/tile_x0_y0_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x0_y0_cv.png' alt='CV'><br><div class='coverage'>28.2% roads</div></td>
+    <td><img src='demo_images/tile_x0_y0_segformer.png' alt='SegFormer'><br><div class='coverage'>1.0% roads</div></td>
+    <td><img src='demo_images/tile_x0_y0_fastseg.png' alt='FastSeg'><br><div class='coverage'>0.0% roads</div></td>
+</tr>
+<tr>
+    <td class='image-name'>tile_x2048_y1024.png</td>
+    <td><img src='demo_images/tile_x2048_y1024_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x2048_y1024_cv.png' alt='CV'><br><div class='coverage'>97.2% roads</div></td>
+    <td><img src='demo_images/tile_x2048_y1024_segformer.png' alt='SegFormer'><br><div class='coverage'>5.4% roads</div></td>
+    <td><img src='demo_images/tile_x2048_y1024_fastseg.png' alt='FastSeg'><br><div class='coverage'>0.0% roads</div></td>
+</tr>
+<tr>
+    <td class='image-name'>tile_x3584_y0.png</td>
+    <td><img src='demo_images/tile_x3584_y0_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x3584_y0_cv.png' alt='CV'><br><div class='coverage'>100.0% roads</div></td>
+    <td><img src='demo_images/tile_x3584_y0_segformer.png' alt='SegFormer'><br><div class='coverage'>7.6% roads</div></td>
+    <td><img src='demo_images/tile_x3584_y0_fastseg.png' alt='FastSeg'><br><div class='coverage'>0.2% roads</div></td>
+</tr>
+<tr>
+    <td class='image-name'>tile_x5120_y768.png</td>
+    <td><img src='demo_images/tile_x5120_y768_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x5120_y768_cv.png' alt='CV'><br><div class='coverage'>100.0% roads</div></td>
+    <td><img src='demo_images/tile_x5120_y768_segformer.png' alt='SegFormer'><br><div class='coverage'>20.3% roads</div></td>
+    <td><img src='demo_images/tile_x5120_y768_fastseg.png' alt='FastSeg'><br><div class='coverage'>5.2% roads</div></td>
+</tr>
+<tr>
+    <td class='image-name'>tile_x6656_y512.png</td>
+    <td><img src='demo_images/tile_x6656_y512_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x6656_y512_cv.png' alt='CV'><br><div class='coverage'>99.9% roads</div></td>
+    <td><img src='demo_images/tile_x6656_y512_segformer.png' alt='SegFormer'><br><div class='coverage'>43.4% roads</div></td>
+    <td><img src='demo_images/tile_x6656_y512_fastseg.png' alt='FastSeg'><br><div class='coverage'>27.1% roads</div></td>
+</tr>
+<tr>
+    <td class='image-name'>tile_x8192_y2816.png</td>
+    <td><img src='demo_images/tile_x8192_y2816_original.png' alt='Original'><br><div class='coverage'>Original Image</div></td>
+    <td><img src='demo_images/tile_x8192_y2816_cv.png' alt='CV'><br><div class='coverage'>98.8% roads</div></td>
+    <td><img src='demo_images/tile_x8192_y2816_segformer.png' alt='SegFormer'><br><div class='coverage'>0.7% roads</div></td>
+    <td><img src='demo_images/tile_x8192_y2816_fastseg.png' alt='FastSeg'><br><div class='coverage'>0.2% roads</div></td>
+</tr>
+
+        </table>
+    </body>
+    </html>
+    

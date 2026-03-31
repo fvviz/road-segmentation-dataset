@@ -1,0 +1,85 @@
+### Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+### Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+### Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+### Type checking / linters / formatters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.pytest_cache/
+
+### Notebooks
+.ipynb_checkpoints/
+
+### Logs / local data
+*.log
+
+### IDEs / editors
+.vscode/
+.idea/
+
+### OS junk
+.DS_Store
+Thumbs.db
+
+### Project data / large artifacts (keep repo code-only)
+files/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+### Common large data formats
+*.tif
+*.tiff
+*.jp2
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pdf
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.nc
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.pickle

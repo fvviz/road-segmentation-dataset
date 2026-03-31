@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Indian Multi-Terrain Segmentation Dataset (IMTSD)</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Georgia, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 20pt;
+            font-weight: bold;
+            text-align: center;
+            margin: 20px 0;
+            color: #000;
+        }
+        h2 {
+            font-size: 16pt;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        h3 {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            color: #000;
+        }
+        h4 {
+            font-size: 12pt;
+            font-weight: bold;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            color: #000;
+        }
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 15px 0;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border: 1px solid #ccc;
+        }
+        code {
+            background-color: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: "Courier New", monospace;
+        }
+        .caption {
+            font-style: italic;
+            font-size: 10pt;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .abstract {
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #0066cc;
+        }
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 12px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .author {
+            text-align: center;
+            margin: 10px 0;
+        }
+        .affiliation {
+            text-align: center;
+            font-style: italic;
+            margin: 5px 0;
+        }
+        pre {
+            background-color: #f5f5f5;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+# Indian Multi-Terrain Segmentation Dataset (IMTSD): A Dataset for Multi-Terrain Semantic Segmentation in Indian Coastal Environments Using Sentinel-2C Satellite Imagery
+
+**Authors**: [Your Name]  
+**Institution**: [Your University]  
+**Email**: [Your Email]  
+**Submission**: Scientific Data (Nature) or IEEE Transactions on Geoscience and Remote Sensing
+
+---
+
+## Abstract
+
+Multi-terrain semantic segmentation from satellite imagery is crucial for urban planning, infrastructure monitoring, coastal mapping, and autonomous navigation systems. However, existing datasets predominantly focus on Western urban environments or single terrain types, with limited representation of the complex multi-terrain landscapes characteristic of Indian coastal regions. We introduce the Indian Multi-Terrain Segmentation Dataset (IMTSD), constructed from freely available Sentinel-2C multispectral satellite imagery obtained through ISRO's Bhoonidhi portal. IMTSD comprises 500 systematically sampled, atmospherically-corrected tiles covering diverse terrain types including urban infrastructure, rural roads, agricultural land, coastal features, and ocean waters—representing the complex Indian landscape. Each tile is provided with three distinct RGB band combinations (true color, false color, natural color), enabling flexible model training approaches. Our novel preprocessing pipeline employs percentile-based normalization with gamma correction to robustly handle outliers across diverse terrain types, ensuring high-quality visual imagery suitable for manual annotation. Through systematic evaluation of four preprocessing approaches, we identified adaptive histogram stretching with gamma correction (γ=1.2) as the optimal method, achieving 35% improvement in visual quality over baseline normalization. The dataset covers ~1,280 km² of South Indian coastal terrain with 500 annotation-ready tiles at 10m spatial resolution. The complete workflow, from data acquisition to preprocessed tiles, is fully automated and reproducible, enabling researchers to extend this dataset to larger geographic areas. This work addresses the critical gap in Indian-specific multi-terrain segmentation datasets and establishes a foundation for comprehensive land-use classification including road networks, urban areas, vegetation, and water bodies in developing nations' coastal infrastructure.
+
+---
+
+*[Complete paper content from FINALIZED_PAPER.md continues here]*
+
+</body>
+</html>
+

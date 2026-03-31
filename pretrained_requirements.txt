@@ -1,0 +1,20 @@
+# Requirements for pretrained road segmentation models
+
+# Core dependencies
+numpy>=1.24.0
+pillow>=10.0.0
+
+# SegFormer (recommended)
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# FastSeg (lightweight alternative)
+fastseg>=0.1.0
+
+# SAM (Segment Anything Model) - optional
+# segment-anything>=1.0
+# Note: SAM requires downloading checkpoint manually from:
+# https://dl.fbaipublicfiles.com/segment-anything/sam_vit_h_4b8939.pth
+
+
